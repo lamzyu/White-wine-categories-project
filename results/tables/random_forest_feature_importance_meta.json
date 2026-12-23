@@ -1,0 +1,14 @@
+{
+  "model_id": "random_forest",
+  "run_id": "rf_final",
+  "split": "val",
+  "n_validation_samples": 397,
+  "permutation_scoring": "f1_macro",
+  "baseline_val_macro_f1": 0.603160848079069,
+  "n_repeats": 30,
+  "seed": 42,
+  "impurity_source": "RandomForestClassifier.feature_importances_",
+  "impurity_scope": "training fit; lower impurity decrease weighted by class weights",
+  "permutation_scope": "validation Macro-F1 decrease after shuffling one feature",
+  "interpretation": "importance is predictive association, not causal effect"
+}

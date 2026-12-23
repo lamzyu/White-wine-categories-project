@@ -1,0 +1,71 @@
+{
+  "n_rows": 4898,
+  "n_cols_feature": 11,
+  "columns": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol",
+    "quality",
+    "__row_id",
+    "__group_key"
+  ],
+  "dtypes": {
+    "fixed acidity": "float64",
+    "volatile acidity": "float64",
+    "citric acid": "float64",
+    "residual sugar": "float64",
+    "chlorides": "float64",
+    "free sulfur dioxide": "float64",
+    "total sulfur dioxide": "float64",
+    "density": "float64",
+    "pH": "float64",
+    "sulphates": "float64",
+    "alcohol": "float64",
+    "quality": "int64"
+  },
+  "non_numeric_columns": [],
+  "missing_total": 0,
+  "missing_by_col": {},
+  "exact_duplicate_rows": 937,
+  "n_unique_rows": 3961,
+  "n_feature_groups": 3961,
+  "n_groups_with_multiple_quality": 0,
+  "rows_in_multi_quality_groups": 0,
+  "quality_min": 3,
+  "quality_max": 9,
+  "quality_values": {
+    "3": 20,
+    "4": 163,
+    "5": 1457,
+    "6": 2198,
+    "7": 880,
+    "8": 175,
+    "9": 5
+  },
+  "quality_out_of_range": 0,
+  "non_positive_count": {
+    "citric acid": 19
+  },
+  "outlier_iqr_count": {
+    "fixed acidity": 119,
+    "volatile acidity": 186,
+    "citric acid": 270,
+    "residual sugar": 7,
+    "chlorides": 208,
+    "free sulfur dioxide": 50,
+    "total sulfur dioxide": 19,
+    "density": 5,
+    "pH": 75,
+    "sulphates": 124,
+    "alcohol": 0
+  },
+  "outlier_total_rows_any_feature": 883
+}

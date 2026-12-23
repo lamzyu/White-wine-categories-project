@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "artifact_verification_passed": true,
+  "audit_completed": true,
+  "refit_discrepancy_count": 0,
+  "saved_models_checked": 10,
+  "refitted_configurations": 0,
+  "test_csv_opened": false,
+  "elapsed_seconds": 0.6802792919916101,
+  "refit_summary": {}
+}

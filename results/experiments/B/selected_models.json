@@ -1,0 +1,76 @@
+{
+  "model_id": "logistic_regression",
+  "main_run_id": "selected_v2",
+  "search_exhaustive": true,
+  "n_experiments_total": 67,
+  "n_ablation_candidates": 66,
+  "ranking_rule": "val_macro_f1 降序 -> val_macro_recall 降序 -> val_accuracy 降序 -> n_features 升序 -> 删除特征名称升序；保留原始精度排序",
+  "versions": [
+    {
+      "role": "main",
+      "run_id": "selected_v2",
+      "kept_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "dropped_features": [],
+      "val_macro_f1": 0.5201334190352722,
+      "note": "现有主模型原样保留（selected_v2），三件套哈希与原交付一致"
+    },
+    {
+      "role": "ablation_1",
+      "run_id": "ablation_drop_chlorides__total_sulfur_dioxide_v1",
+      "kept_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "free sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "dropped_features": [
+        "chlorides",
+        "total sulfur dioxide"
+      ],
+      "n_features": 9,
+      "val_macro_f1": 0.51680507303039,
+      "delta_val_macro_f1_vs_main": -0.003328346004882188,
+      "rank_in_candidates": 1
+    },
+    {
+      "role": "ablation_2",
+      "run_id": "ablation_drop_chlorides_v1",
+      "kept_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "dropped_features": [
+        "chlorides"
+      ],
+      "n_features": 10,
+      "val_macro_f1": 0.5167003592864385,
+      "delta_val_macro_f1_vs_main": -0.003433059748833678,
+      "rank_in_candidates": 2
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "evaluation_id": "frozen_v1",
+  "frozen_at": "2026-12-19",
+  "selection_basis": "此前统一验证集汇总；最终测试集不参与选择。C 选用已汇总的 selected_val_best_v1。",
+  "models": [
+    {
+      "model_id": "majority",
+      "run_id": "baseline_v1",
+      "result_dir": "A、E统一接口和冻结条件/outputs/results/majority/baseline_v1",
+      "sha256": {
+        "metrics.json": "b969dd1e1a3dbcb781992ea1458c9166241cfa8094a8061ecd3e0f6ea7d2425c",
+        "model.joblib": "ab9c1e59dbff70207ed53093980364b93f53f2df44cbf24e81de707ca85b5332"
+      }
+    },
+    {
+      "model_id": "logistic_regression",
+      "run_id": "selected_v2",
+      "result_dir": "B交付包/results/logistic_regression/selected_v2",
+      "sha256": {
+        "metrics.json": "6066cf10bf376e771ddc17864390180edfd749cb9355de30049b85c448c64d30",
+        "model.joblib": "6da5b28f91a0f97b02e986789fec13a89e2a60efa2e13a6043d1ea98dc1d2dd9"
+      }
+    },
+    {
+      "model_id": "decision_tree",
+      "run_id": "selected_val_best_v1",
+      "result_dir": "C交付包/outputs/results/decision_tree/selected_val_best_v1",
+      "sha256": {
+        "metrics.json": "b063b86de20d18d3e96ad7851dd55db4047d659258ebc6211722eee4e5cebef5",
+        "model.joblib": "3596d4ab297399c8748273a6bc0524063fe21698c8d9061b01405a9f57a80456"
+      }
+    },
+    {
+      "model_id": "random_forest",
+      "run_id": "rf_final",
+      "result_dir": "D交付包/outputs/results/random_forest/rf_final",
+      "sha256": {
+        "metrics.json": "e8c2a1c4dadc3734718b7a45684a30e66056df5819cdc93d0ef1ff4395b036c8",
+        "model.joblib": "9cfc30939f215860d5b3041f576a27dac5848fa63740ea6bfc15bd4604609761"
+      }
+    }
+  ]
+}

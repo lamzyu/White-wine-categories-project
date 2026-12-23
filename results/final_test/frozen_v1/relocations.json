@@ -1,0 +1,6 @@
+{
+  "A、E统一接口和冻结条件/outputs/results/majority/baseline_v1": "results/models/majority/baseline_v1",
+  "B交付包/results/logistic_regression/selected_v2": "results/models/logistic_regression/selected_v2",
+  "C交付包/outputs/results/decision_tree/selected_val_best_v1": "results/models/decision_tree/selected_val_best_v1",
+  "D交付包/outputs/results/random_forest/rf_final": "results/models/random_forest/rf_final"
+}

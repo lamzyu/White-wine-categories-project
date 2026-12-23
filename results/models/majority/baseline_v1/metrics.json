@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "model_id": "majority",
+  "run_id": "baseline_v1",
+  "split": "val",
+  "seed": 42,
+  "trained_on": "train",
+  "features": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "params": {
+    "strategy": "most_frequent"
+  },
+  "search_space": {},
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "data_fingerprints": {
+    "split_indices.json": "577b50ff52aa72ccac048015b9dcb0ed46a38dbd992487dd8cb4409f89a0ccde",
+    "X_columns.json": "eb8ef113ad90efb4fa24d3413ba90c5205e82a6b4f5c7af4187fe664ebd809ae",
+    "train.csv": "c24416f318ae658483c3acf4c0352cbed4b901e661942ee3249b5afeea52b410",
+    "val.csv": "4f43924fff9de4abcda688a336943fe57c05a4648dbb34237cfd28c493917268"
+  },
+  "accuracy": 0.4508816120906801,
+  "macro_precision": 0.15029387069689337,
+  "macro_recall": 0.3333333333333333,
+  "macro_f1": 0.20717592592592593,
+  "per_class": {
+    "0": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 135
+    },
+    "1": {
+      "precision": 0.4508816120906801,
+      "recall": 1.0,
+      "f1": 0.6215277777777778,
+      "support": 179
+    },
+    "2": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 83
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      135,
+      0
+    ],
+    [
+      0,
+      179,
+      0
+    ],
+    [
+      0,
+      83,
+      0
+    ]
+  ],
+  "fit_seconds": 0.0036479170667007565
+}

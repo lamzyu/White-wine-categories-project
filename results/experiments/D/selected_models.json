@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "model_id": "random_forest",
+  "main_run_id": "rf_final",
+  "total_experiments": 67,
+  "ablation_candidates": 66,
+  "exhaustive_search": true,
+  "selection_metric": "val_macro_f1",
+  "selection_order": [
+    "val_macro_f1 descending",
+    "val_macro_recall descending",
+    "val_accuracy descending",
+    "fewer retained features first",
+    "deleted feature names ascending"
+  ],
+  "models": [
+    {
+      "role": "main",
+      "model_id": "random_forest",
+      "run_id": "rf_final",
+      "result_dir": "outputs/results/random_forest/rf_final",
+      "experiment_id": "main__all_11",
+      "keep_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "drop_features": [],
+      "n_features": 11,
+      "ablation_rank": null,
+      "val_accuracy": 0.6045340050377834,
+      "val_macro_precision": 0.6094125304442765,
+      "val_macro_recall": 0.599201108177797,
+      "val_macro_f1": 0.603160848079069,
+      "delta_val_macro_f1": 0.0
+    },
+    {
+      "role": "ablation_1",
+      "model_id": "random_forest",
+      "run_id": "ablation_rank1_v1",
+      "result_dir": "outputs/results/random_forest/ablation_rank1_v1",
+      "experiment_id": "single_drop_08__density",
+      "keep_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "drop_features": [
+        "density"
+      ],
+      "n_features": 10,
+      "ablation_rank": 1,
+      "val_accuracy": 0.6120906801007556,
+      "val_macro_precision": 0.6150274676590466,
+      "val_macro_recall": 0.6072746188561404,
+      "val_macro_f1": 0.6091716873810767,
+      "delta_val_macro_f1": 0.006010839302007742
+    },
+    {
+      "role": "ablation_2",
+      "model_id": "random_forest",
+      "run_id": "ablation_rank2_v1",
+      "result_dir": "outputs/results/random_forest/ablation_rank2_v1",
+      "experiment_id": "double_drop_28__residual sugar__chlorides",
+      "keep_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "drop_features": [
+        "residual sugar",
+        "chlorides"
+      ],
+      "n_features": 9,
+      "ablation_rank": 2,
+      "val_accuracy": 0.6095717884130982,
+      "val_macro_precision": 0.6189743589743589,
+      "val_macro_recall": 0.5958569639617856,
+      "val_macro_f1": 0.6042917622802071,
+      "delta_val_macro_f1": 0.001130914201138089
+    }
+  ]
+}

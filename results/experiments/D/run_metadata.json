@@ -1,0 +1,23 @@
+{
+  "model_id": "random_forest",
+  "main_run_id": "rf_final",
+  "seed": 42,
+  "total_experiments": 67,
+  "ablation_candidates": 66,
+  "exhaustive_search": true,
+  "frozen_feature_count": 11,
+  "main_file_sha256_before": {
+    "metrics.json": "e8c2a1c4dadc3734718b7a45684a30e66056df5819cdc93d0ef1ff4395b036c8",
+    "predictions.csv": "0c07291f0d6d71acaf11c64247d21ca7a082332a3100d70cda2dbf751fd492d6",
+    "model.joblib": "9cfc30939f215860d5b3041f576a27dac5848fa63740ea6bfc15bd4604609761"
+  },
+  "main_file_sha256_after": {
+    "metrics.json": "e8c2a1c4dadc3734718b7a45684a30e66056df5819cdc93d0ef1ff4395b036c8",
+    "predictions.csv": "0c07291f0d6d71acaf11c64247d21ca7a082332a3100d70cda2dbf751fd492d6",
+    "model.joblib": "9cfc30939f215860d5b3041f576a27dac5848fa63740ea6bfc15bd4604609761"
+  },
+  "selected_run_ids": [
+    "ablation_rank1_v1",
+    "ablation_rank2_v1"
+  ]
+}

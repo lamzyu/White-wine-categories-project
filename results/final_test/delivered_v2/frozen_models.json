@@ -1,0 +1,167 @@
+{
+  "evaluation_id": "delivered_v2",
+  "frozen_at_utc": "2026-12-21T13:32:02.072982+00:00",
+  "policy": "Original delivered artifacts only; no fit/refit; candidates fixed before test access. Test already used for frozen_v1; this is supplemental evaluation, not a new untouched holdout.",
+  "selection_basis": "delivered validation macro_f1",
+  "selected_before_test": {
+    "member": "D",
+    "model_id": "random_forest",
+    "run_id": "ablation_rank1_v1",
+    "role": "ablation_1",
+    "dropped_features": [
+      "density"
+    ],
+    "val_macro_f1": 0.6091716873810767,
+    "model_sha256": "3c8637bfa94d5548ef10a156d7cb087b5ad869ae925fabecfe0adf3fa4d5c93d"
+  },
+  "models": [
+    {
+      "member": "E",
+      "model_id": "majority",
+      "run_id": "baseline_v1",
+      "role": "baseline",
+      "dropped_features": [],
+      "val_macro_f1": 0.20717592592592593,
+      "model_sha256": "ab9c1e59dbff70207ed53093980364b93f53f2df44cbf24e81de707ca85b5332"
+    },
+    {
+      "member": "B",
+      "model_id": "logistic_regression",
+      "run_id": "selected_v2",
+      "role": "main",
+      "dropped_features": [],
+      "val_macro_f1": 0.5201334190352722,
+      "model_sha256": "6da5b28f91a0f97b02e986789fec13a89e2a60efa2e13a6043d1ea98dc1d2dd9"
+    },
+    {
+      "member": "B",
+      "model_id": "logistic_regression",
+      "run_id": "ablation_drop_chlorides__total_sulfur_dioxide_v1",
+      "role": "ablation_1",
+      "dropped_features": [
+        "chlorides",
+        "total sulfur dioxide"
+      ],
+      "val_macro_f1": 0.51680507303039,
+      "model_sha256": "e4e1926917b1703aca7f44e7db11dae9edbfa6d1afe6859e27b7da38e0167811"
+    },
+    {
+      "member": "B",
+      "model_id": "logistic_regression",
+      "run_id": "ablation_drop_chlorides_v1",
+      "role": "ablation_2",
+      "dropped_features": [
+        "chlorides"
+      ],
+      "val_macro_f1": 0.5167003592864385,
+      "model_sha256": "f2f927ea3b15bd6c80c4ced14976214f8ddf05534d5d1f26fa0246760b794614"
+    },
+    {
+      "member": "C",
+      "model_id": "decision_tree",
+      "run_id": "selected_val_best_v1",
+      "role": "main",
+      "dropped_features": [],
+      "val_macro_f1": 0.5652474160176343,
+      "model_sha256": "3596d4ab297399c8748273a6bc0524063fe21698c8d9061b01405a9f57a80456"
+    },
+    {
+      "member": "C",
+      "model_id": "decision_tree",
+      "run_id": "ablation_drop1_citric_acid_v1",
+      "role": "ablation_1",
+      "dropped_features": [
+        "citric acid"
+      ],
+      "val_macro_f1": 0.5782602993333633,
+      "model_sha256": "6b85618d5bd89367bfb564c3e7dbbc170eb20535856e60322a9c1c517fa4fbb3"
+    },
+    {
+      "member": "C",
+      "model_id": "decision_tree",
+      "run_id": "ablation_drop1_chlorides_v1",
+      "role": "ablation_2",
+      "dropped_features": [
+        "chlorides"
+      ],
+      "val_macro_f1": 0.568487861947938,
+      "model_sha256": "9de86186176fa3975d337da6f65f4bd0f8600fae51ac788c688822ebbbe682d5"
+    },
+    {
+      "member": "D",
+      "model_id": "random_forest",
+      "run_id": "rf_final",
+      "role": "main",
+      "dropped_features": [],
+      "val_macro_f1": 0.603160848079069,
+      "model_sha256": "9cfc30939f215860d5b3041f576a27dac5848fa63740ea6bfc15bd4604609761"
+    },
+    {
+      "member": "D",
+      "model_id": "random_forest",
+      "run_id": "ablation_rank1_v1",
+      "role": "ablation_1",
+      "dropped_features": [
+        "density"
+      ],
+      "val_macro_f1": 0.6091716873810767,
+      "model_sha256": "3c8637bfa94d5548ef10a156d7cb087b5ad869ae925fabecfe0adf3fa4d5c93d"
+    },
+    {
+      "member": "D",
+      "model_id": "random_forest",
+      "run_id": "ablation_rank2_v1",
+      "role": "ablation_2",
+      "dropped_features": [
+        "residual sugar",
+        "chlorides"
+      ],
+      "val_macro_f1": 0.6042917622802071,
+      "model_sha256": "31cd8b3f00fef9cdedaa89bac505312b5dc4e4f086fc979f7f79a0e8b41cb44f"
+    }
+  ],
+  "protected_hashes": {
+    "results/models/decision_tree/.DS_Store": "6af7692a9ba7be30c3683de5855769eeb99e5c416fd421adc6cbb43e23ebfacb",
+    "results/models/random_forest/.DS_Store": "804b8604a2bb625933718dadd170a2b8234c4862041ff21aeaa863f922f239ba",
+    "results/models/logistic_regression/ablation_drop_chlorides__total_sulfur_dioxide_v1/metrics.json": "2da3b991cb8c3d1990012718d70e969816a4d5104c8c7000ebd39e79600ddfaf",
+    "results/models/logistic_regression/ablation_drop_chlorides__total_sulfur_dioxide_v1/predictions.csv": "90f6681cf11bbf68cc3faa6dc8ff4bef4eb06597e17e3db61f7a3040484840a2",
+    "results/models/logistic_regression/ablation_drop_chlorides__total_sulfur_dioxide_v1/model.joblib": "e4e1926917b1703aca7f44e7db11dae9edbfa6d1afe6859e27b7da38e0167811",
+    "results/models/logistic_regression/selected_v2/metrics.json": "6066cf10bf376e771ddc17864390180edfd749cb9355de30049b85c448c64d30",
+    "results/models/logistic_regression/selected_v2/predictions.csv": "808554bc8587bf720d4a6e9a6f8f1081da5e5c9a70e54164e1e6c78523a160a7",
+    "results/models/logistic_regression/selected_v2/model.joblib": "6da5b28f91a0f97b02e986789fec13a89e2a60efa2e13a6043d1ea98dc1d2dd9",
+    "results/models/logistic_regression/ablation_drop_chlorides_v1/metrics.json": "086c0764de176fa86d42180611bb8f1eec1d46291393990923839439740e4e5e",
+    "results/models/logistic_regression/ablation_drop_chlorides_v1/predictions.csv": "118d0971d20722ac83d42337d4d6aa148d09cc325d2427dbfd0154ea17880906",
+    "results/models/logistic_regression/ablation_drop_chlorides_v1/model.joblib": "f2f927ea3b15bd6c80c4ced14976214f8ddf05534d5d1f26fa0246760b794614",
+    "results/models/majority/baseline_v1/metrics.json": "b969dd1e1a3dbcb781992ea1458c9166241cfa8094a8061ecd3e0f6ea7d2425c",
+    "results/models/majority/baseline_v1/predictions.csv": "b8b414109997920c93040d762f57e1399854a3cd737423170cf01a5eb6e47562",
+    "results/models/majority/baseline_v1/model.joblib": "ab9c1e59dbff70207ed53093980364b93f53f2df44cbf24e81de707ca85b5332",
+    "results/models/decision_tree/ablation_drop1_citric_acid_v1/metrics.json": "5050d69e17fdd37aaedfb308de7b75cef8ea8746817e224d23776f786576276c",
+    "results/models/decision_tree/ablation_drop1_citric_acid_v1/predictions.csv": "0455114e6884a24e3c78ccc41ded0adcec9d49feda33cdc7d4c0d08b8c88e7d2",
+    "results/models/decision_tree/ablation_drop1_citric_acid_v1/model.joblib": "6b85618d5bd89367bfb564c3e7dbbc170eb20535856e60322a9c1c517fa4fbb3",
+    "results/models/decision_tree/selected_val_best_v1/metrics.json": "b063b86de20d18d3e96ad7851dd55db4047d659258ebc6211722eee4e5cebef5",
+    "results/models/decision_tree/selected_val_best_v1/predictions.csv": "6c3b49fafcf045d0966f92f67658b509350e93a49ea7175c67d65b6fc89d1e4a",
+    "results/models/decision_tree/selected_val_best_v1/model.joblib": "3596d4ab297399c8748273a6bc0524063fe21698c8d9061b01405a9f57a80456",
+    "results/models/decision_tree/ablation_drop1_chlorides_v1/metrics.json": "1a3f8076ad8e888c6460ff27dc3727a402be51b6e9dec1b7514b28a2f3d00c53",
+    "results/models/decision_tree/ablation_drop1_chlorides_v1/predictions.csv": "f7b761cd89e8b1ba1bf99581e80e15034606324aa163eac7ade8a8226630cc67",
+    "results/models/decision_tree/ablation_drop1_chlorides_v1/model.joblib": "9de86186176fa3975d337da6f65f4bd0f8600fae51ac788c688822ebbbe682d5",
+    "results/models/random_forest/rf_final/metrics.json": "e8c2a1c4dadc3734718b7a45684a30e66056df5819cdc93d0ef1ff4395b036c8",
+    "results/models/random_forest/rf_final/predictions.csv": "0c07291f0d6d71acaf11c64247d21ca7a082332a3100d70cda2dbf751fd492d6",
+    "results/models/random_forest/rf_final/model.joblib": "9cfc30939f215860d5b3041f576a27dac5848fa63740ea6bfc15bd4604609761",
+    "results/models/random_forest/ablation_rank1_v1/metrics.json": "484f2a77885fed3e23f9ab3ba08151f4e0b502aa00c0dd28fdf43af940622a55",
+    "results/models/random_forest/ablation_rank1_v1/predictions.csv": "7c17b30481c4fbf5660389dfd2093bd45a63f3cbd3ddb33d4510c68c0dc170e1",
+    "results/models/random_forest/ablation_rank1_v1/model.joblib": "3c8637bfa94d5548ef10a156d7cb087b5ad869ae925fabecfe0adf3fa4d5c93d",
+    "results/models/random_forest/ablation_rank2_v1/metrics.json": "68aacf40410160c9206b8da0caa6f81ea92d112f5d8f8d7f9f5ea110961d06aa",
+    "results/models/random_forest/ablation_rank2_v1/predictions.csv": "a74fe441d74bcd8c8b5536a7d637190c0b5b98f372b528a3546622eba5bd53d4",
+    "results/models/random_forest/ablation_rank2_v1/model.joblib": "31cd8b3f00fef9cdedaa89bac505312b5dc4e4f086fc979f7f79a0e8b41cb44f",
+    "data/splits/X_columns.json": "eb8ef113ad90efb4fa24d3413ba90c5205e82a6b4f5c7af4187fe664ebd809ae",
+    "data/splits/split_indices.json": "577b50ff52aa72ccac048015b9dcb0ed46a38dbd992487dd8cb4409f89a0ccde",
+    "data/splits/val.csv": "4f43924fff9de4abcda688a336943fe57c05a4648dbb34237cfd28c493917268",
+    "data/splits/test.csv": "5aeed6c3589ec1bc3f516aeb38c7de72381e290e7dd02b631e7625b69d893e88",
+    "data/splits/train.csv": "c24416f318ae658483c3acf4c0352cbed4b901e661942ee3249b5afeea52b410",
+    "results/final_test/frozen_v1/.Rhistory": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/final_test/frozen_v1/results.json": "de449d382ff7909397ff10f9aba32babd869c8060620dabeacc11f767c0169d5",
+    "results/final_test/frozen_v1/frozen_models.json": "de6aeacb0180a2f2264301c4a61d7a6e334e7c313c62a442c721f31031ba77f7",
+    "results/final_test/frozen_v1/测试集评估说明.md": "8890f2d94a30167ce3b8c605a961055145de1bf64313b34988726c0b8244d473",
+    "results/final_test/frozen_v1/relocations.json": "4252cb7a2e4e992abe163d3a8c08d5c4eff37dc01da87d27c949192118b5d46b"
+  }
+}

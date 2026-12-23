@@ -1,0 +1,29 @@
+{
+  "model": "logistic_regression",
+  "params": {
+    "C": 0.01,
+    "class_weight": "balanced",
+    "max_iter": 2000,
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "random_state": 42
+  },
+  "search_grid": {
+    "C": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "class_weight": [
+      "None",
+      "balanced"
+    ]
+  },
+  "val_macro_f1": 0.5201,
+  "val_accuracy": 0.5189,
+  "val_recall_较高": 0.7711,
+  "train_macro_f1": 0.5421,
+  "train_seconds": 0.006,
+  "fitted_on": "train(3167) only; val 仅用于选择; test 未触碰"
+}

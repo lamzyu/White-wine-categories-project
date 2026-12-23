@@ -1,0 +1,528 @@
+{
+  "evaluation_id": "delivered_v2",
+  "sample_count": 397,
+  "fit_called": false,
+  "protected_hashes_unchanged": true,
+  "prior_test_models_match": [
+    "majority",
+    "logistic_regression",
+    "decision_tree",
+    "random_forest"
+  ],
+  "models": [
+    {
+      "member": "E",
+      "model_id": "majority",
+      "run_id": "baseline_v1",
+      "role": "baseline",
+      "dropped_features": [],
+      "val_macro_f1": 0.20717592592592593,
+      "model_sha256": "ab9c1e59dbff70207ed53093980364b93f53f2df44cbf24e81de707ca85b5332",
+      "accuracy": 0.4508816120906801,
+      "macro_precision": 0.15029387069689337,
+      "macro_recall": 0.3333333333333333,
+      "macro_f1": 0.20717592592592593,
+      "per_class": {
+        "0": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.4508816120906801,
+          "recall": 1.0,
+          "f1": 0.6215277777777778,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          135,
+          0
+        ],
+        [
+          0,
+          179,
+          0
+        ],
+        [
+          0,
+          83,
+          0
+        ]
+      ]
+    },
+    {
+      "member": "B",
+      "model_id": "logistic_regression",
+      "run_id": "selected_v2",
+      "role": "main",
+      "dropped_features": [],
+      "val_macro_f1": 0.5201334190352722,
+      "model_sha256": "6da5b28f91a0f97b02e986789fec13a89e2a60efa2e13a6043d1ea98dc1d2dd9",
+      "accuracy": 0.5591939546599496,
+      "macro_precision": 0.5634216905152866,
+      "macro_recall": 0.6067605825744526,
+      "macro_f1": 0.5590315565159027,
+      "per_class": {
+        "0": {
+          "precision": 0.6462585034013606,
+          "recall": 0.7037037037037037,
+          "f1": 0.6737588652482269,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.6095238095238096,
+          "recall": 0.3575418994413408,
+          "f1": 0.4507042253521127,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.43448275862068964,
+          "recall": 0.7590361445783133,
+          "f1": 0.5526315789473685,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          95,
+          26,
+          14
+        ],
+        [
+          47,
+          64,
+          68
+        ],
+        [
+          5,
+          15,
+          63
+        ]
+      ]
+    },
+    {
+      "member": "B",
+      "model_id": "logistic_regression",
+      "run_id": "ablation_drop_chlorides__total_sulfur_dioxide_v1",
+      "role": "ablation_1",
+      "dropped_features": [
+        "chlorides",
+        "total sulfur dioxide"
+      ],
+      "val_macro_f1": 0.51680507303039,
+      "model_sha256": "e4e1926917b1703aca7f44e7db11dae9edbfa6d1afe6859e27b7da38e0167811",
+      "accuracy": 0.5415617128463476,
+      "macro_precision": 0.5500871383757406,
+      "macro_recall": 0.5915713339598826,
+      "macro_f1": 0.5392026194945903,
+      "per_class": {
+        "0": {
+          "precision": 0.6291390728476821,
+          "recall": 0.7037037037037037,
+          "f1": 0.6643356643356644,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.6105263157894737,
+          "recall": 0.3240223463687151,
+          "f1": 0.4233576642335766,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.4105960264900662,
+          "recall": 0.7469879518072289,
+          "f1": 0.5299145299145299,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          95,
+          22,
+          18
+        ],
+        [
+          50,
+          58,
+          71
+        ],
+        [
+          6,
+          15,
+          62
+        ]
+      ]
+    },
+    {
+      "member": "B",
+      "model_id": "logistic_regression",
+      "run_id": "ablation_drop_chlorides_v1",
+      "role": "ablation_2",
+      "dropped_features": [
+        "chlorides"
+      ],
+      "val_macro_f1": 0.5167003592864385,
+      "model_sha256": "f2f927ea3b15bd6c80c4ced14976214f8ddf05534d5d1f26fa0246760b794614",
+      "accuracy": 0.5667506297229219,
+      "macro_precision": 0.570412611192753,
+      "macro_recall": 0.6101933078891191,
+      "macro_f1": 0.5662723720876784,
+      "per_class": {
+        "0": {
+          "precision": 0.6418918918918919,
+          "recall": 0.7037037037037037,
+          "f1": 0.6713780918727915,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.6296296296296297,
+          "recall": 0.37988826815642457,
+          "f1": 0.4738675958188153,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.4397163120567376,
+          "recall": 0.7469879518072289,
+          "f1": 0.5535714285714286,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          95,
+          25,
+          15
+        ],
+        [
+          47,
+          68,
+          64
+        ],
+        [
+          6,
+          15,
+          62
+        ]
+      ]
+    },
+    {
+      "member": "C",
+      "model_id": "decision_tree",
+      "run_id": "selected_val_best_v1",
+      "role": "main",
+      "dropped_features": [],
+      "val_macro_f1": 0.5652474160176343,
+      "model_sha256": "3596d4ab297399c8748273a6bc0524063fe21698c8d9061b01405a9f57a80456",
+      "accuracy": 0.5365239294710328,
+      "macro_precision": 0.5353885135135136,
+      "macro_recall": 0.520529292838642,
+      "macro_f1": 0.5249365307416797,
+      "per_class": {
+        "0": {
+          "precision": 0.5878378378378378,
+          "recall": 0.6444444444444445,
+          "f1": 0.6148409893992933,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.5027027027027027,
+          "recall": 0.5195530726256983,
+          "f1": 0.510989010989011,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.515625,
+          "recall": 0.39759036144578314,
+          "f1": 0.4489795918367347,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          87,
+          45,
+          3
+        ],
+        [
+          58,
+          93,
+          28
+        ],
+        [
+          3,
+          47,
+          33
+        ]
+      ]
+    },
+    {
+      "member": "C",
+      "model_id": "decision_tree",
+      "run_id": "ablation_drop1_citric_acid_v1",
+      "role": "ablation_1",
+      "dropped_features": [
+        "citric acid"
+      ],
+      "val_macro_f1": 0.5782602993333633,
+      "model_sha256": "6b85618d5bd89367bfb564c3e7dbbc170eb20535856e60322a9c1c517fa4fbb3",
+      "accuracy": 0.5415617128463476,
+      "macro_precision": 0.5353305214531395,
+      "macro_recall": 0.5242536876244893,
+      "macro_f1": 0.528123540180228,
+      "per_class": {
+        "0": {
+          "precision": 0.6126760563380281,
+          "recall": 0.6444444444444445,
+          "f1": 0.628158844765343,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.5080213903743316,
+          "recall": 0.5307262569832403,
+          "f1": 0.5191256830601093,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.4852941176470588,
+          "recall": 0.39759036144578314,
+          "f1": 0.4370860927152318,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          87,
+          45,
+          3
+        ],
+        [
+          52,
+          95,
+          32
+        ],
+        [
+          3,
+          47,
+          33
+        ]
+      ]
+    },
+    {
+      "member": "C",
+      "model_id": "decision_tree",
+      "run_id": "ablation_drop1_chlorides_v1",
+      "role": "ablation_2",
+      "dropped_features": [
+        "chlorides"
+      ],
+      "val_macro_f1": 0.568487861947938,
+      "model_sha256": "9de86186176fa3975d337da6f65f4bd0f8600fae51ac788c688822ebbbe682d5",
+      "accuracy": 0.5491183879093199,
+      "macro_precision": 0.5433257258927158,
+      "macro_recall": 0.5313872082578192,
+      "macro_f1": 0.5359047809940592,
+      "per_class": {
+        "0": {
+          "precision": 0.6187050359712231,
+          "recall": 0.6370370370370371,
+          "f1": 0.6277372262773723,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.5185185185185185,
+          "recall": 0.547486033519553,
+          "f1": 0.532608695652174,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.4927536231884058,
+          "recall": 0.40963855421686746,
+          "f1": 0.4473684210526316,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          86,
+          46,
+          3
+        ],
+        [
+          49,
+          98,
+          32
+        ],
+        [
+          4,
+          45,
+          34
+        ]
+      ]
+    },
+    {
+      "member": "D",
+      "model_id": "random_forest",
+      "run_id": "rf_final",
+      "role": "main",
+      "dropped_features": [],
+      "val_macro_f1": 0.603160848079069,
+      "model_sha256": "9cfc30939f215860d5b3041f576a27dac5848fa63740ea6bfc15bd4604609761",
+      "accuracy": 0.6397984886649875,
+      "macro_precision": 0.6412140499204408,
+      "macro_recall": 0.628247398865065,
+      "macro_f1": 0.6337284789937169,
+      "per_class": {
+        "0": {
+          "precision": 0.7235772357723578,
+          "recall": 0.6592592592592592,
+          "f1": 0.689922480620155,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.6051282051282051,
+          "recall": 0.659217877094972,
+          "f1": 0.6310160427807486,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.5949367088607594,
+          "recall": 0.5662650602409639,
+          "f1": 0.5802469135802469,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          89,
+          42,
+          4
+        ],
+        [
+          33,
+          118,
+          28
+        ],
+        [
+          1,
+          35,
+          47
+        ]
+      ]
+    },
+    {
+      "member": "D",
+      "model_id": "random_forest",
+      "run_id": "ablation_rank1_v1",
+      "role": "ablation_1",
+      "dropped_features": [
+        "density"
+      ],
+      "val_macro_f1": 0.6091716873810767,
+      "model_sha256": "3c8637bfa94d5548ef10a156d7cb087b5ad869ae925fabecfe0adf3fa4d5c93d",
+      "accuracy": 0.6347607052896725,
+      "macro_precision": 0.6345120808283996,
+      "macro_recall": 0.6239160656696723,
+      "macro_f1": 0.628180938066997,
+      "per_class": {
+        "0": {
+          "precision": 0.7272727272727273,
+          "recall": 0.6518518518518519,
+          "f1": 0.6875,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.6030927835051546,
+          "recall": 0.6536312849162011,
+          "f1": 0.6273458445040214,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.573170731707317,
+          "recall": 0.5662650602409639,
+          "f1": 0.5696969696969697,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          88,
+          43,
+          4
+        ],
+        [
+          31,
+          117,
+          31
+        ],
+        [
+          2,
+          34,
+          47
+        ]
+      ]
+    },
+    {
+      "member": "D",
+      "model_id": "random_forest",
+      "run_id": "ablation_rank2_v1",
+      "role": "ablation_2",
+      "dropped_features": [
+        "residual sugar",
+        "chlorides"
+      ],
+      "val_macro_f1": 0.6042917622802071,
+      "model_sha256": "31cd8b3f00fef9cdedaa89bac505312b5dc4e4f086fc979f7f79a0e8b41cb44f",
+      "accuracy": 0.6448362720403022,
+      "macro_precision": 0.6455746150868102,
+      "macro_recall": 0.6310318036058989,
+      "macro_f1": 0.6371738648947952,
+      "per_class": {
+        "0": {
+          "precision": 0.7398373983739838,
+          "recall": 0.674074074074074,
+          "f1": 0.7054263565891473,
+          "support": 135
+        },
+        "1": {
+          "precision": 0.6071428571428571,
+          "recall": 0.664804469273743,
+          "f1": 0.6346666666666667,
+          "support": 179
+        },
+        "2": {
+          "precision": 0.5897435897435898,
+          "recall": 0.5542168674698795,
+          "f1": 0.5714285714285714,
+          "support": 83
+        }
+      },
+      "confusion_matrix": [
+        [
+          91,
+          41,
+          3
+        ],
+        [
+          31,
+          119,
+          29
+        ],
+        [
+          1,
+          36,
+          46
+        ]
+      ]
+    }
+  ]
+}

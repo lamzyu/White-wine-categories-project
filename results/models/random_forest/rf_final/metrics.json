@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "model_id": "random_forest",
+  "run_id": "rf_final",
+  "split": "val",
+  "seed": 42,
+  "trained_on": "train",
+  "features": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "params": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": 16,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 400,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "search_space": {
+    "n_estimators": [
+      400,
+      600,
+      800,
+      1000
+    ],
+    "max_depth": [
+      8,
+      12,
+      16,
+      24,
+      null
+    ],
+    "min_samples_leaf": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "max_features": [
+      "sqrt",
+      0.35,
+      0.5,
+      0.75,
+      null
+    ],
+    "class_weight": [
+      null,
+      "balanced",
+      "balanced_subsample"
+    ],
+    "selection_metric": "val_macro_f1",
+    "strategy": "staged comparison on train/val without cross-validation"
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "data_fingerprints": {
+    "split_indices.json": "577b50ff52aa72ccac048015b9dcb0ed46a38dbd992487dd8cb4409f89a0ccde",
+    "X_columns.json": "eb8ef113ad90efb4fa24d3413ba90c5205e82a6b4f5c7af4187fe664ebd809ae",
+    "train.csv": "c24416f318ae658483c3acf4c0352cbed4b901e661942ee3249b5afeea52b410",
+    "val.csv": "4f43924fff9de4abcda688a336943fe57c05a4648dbb34237cfd28c493917268"
+  },
+  "accuracy": 0.6045340050377834,
+  "macro_precision": 0.6094125304442765,
+  "macro_recall": 0.599201108177797,
+  "macro_f1": 0.603160848079069,
+  "per_class": {
+    "0": {
+      "precision": 0.6416666666666667,
+      "recall": 0.5703703703703704,
+      "f1": 0.6039215686274509,
+      "support": 135
+    },
+    "1": {
+      "precision": 0.5816326530612245,
+      "recall": 0.6368715083798883,
+      "f1": 0.608,
+      "support": 179
+    },
+    "2": {
+      "precision": 0.6049382716049383,
+      "recall": 0.5903614457831325,
+      "f1": 0.5975609756097561,
+      "support": 83
+    }
+  },
+  "confusion_matrix": [
+    [
+      77,
+      52,
+      6
+    ],
+    [
+      39,
+      114,
+      26
+    ],
+    [
+      4,
+      30,
+      49
+    ]
+  ],
+  "fit_seconds": 1.7084949999698438
+}

@@ -1,0 +1,154 @@
+{
+  "member": "C",
+  "model_id": "decision_tree",
+  "generated_on": "2026-12-20",
+  "data_protocol": {
+    "split": "val",
+    "trained_on": "train",
+    "seed": 42,
+    "n_train": 3167,
+    "n_val": 397,
+    "test_used": false,
+    "note": "固定 train/val，未重新划分、未读取 test.csv、未做交叉验证"
+  },
+  "selection_rule": [
+    "val Macro-F1 降序",
+    "并列则 val Macro-Recall 降序",
+    "再并列则 val Accuracy 降序",
+    "仍并列则优先特征更少的模型",
+    "最后按删除特征名称排序，保证可复现"
+  ],
+  "candidate_search": {
+    "main_configs": 1,
+    "single_drop": 11,
+    "double_drop": 55,
+    "total_configs": 67,
+    "exhaustive": true,
+    "note": "C(11,1) 与 C(11,2) 全部枚举，未设置候选筛选预算"
+  },
+  "models": [
+    {
+      "role": "main",
+      "model_id": "decision_tree",
+      "run_id": "selected_val_best_v1",
+      "model_dir": "outputs/results/decision_tree/selected_val_best_v1",
+      "n_features_used": 11,
+      "kept_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "deleted_features": [],
+      "val_macro_f1": 0.5652474160176343,
+      "val_macro_recall": 0.5589577012789416,
+      "val_accuracy": 0.5743073047858942,
+      "delta_val_macro_f1": 0.0,
+      "rank_among_66_ablation_candidates": null,
+      "note": "上一轮主模型原样复制，未覆盖、未改写；文件哈希见 verification",
+      "artifact_sha256_unchanged": true
+    },
+    {
+      "role": "ablation_1",
+      "model_id": "decision_tree",
+      "run_id": "ablation_drop1_citric_acid_v1",
+      "model_dir": "outputs/results/decision_tree/ablation_drop1_citric_acid_v1",
+      "n_features_used": 10,
+      "kept_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "residual sugar",
+        "chlorides",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "deleted_features": [
+        "citric acid"
+      ],
+      "val_macro_f1": 0.5782602993333633,
+      "val_macro_recall": 0.5701308856364835,
+      "val_accuracy": 0.5894206549118388,
+      "delta_val_macro_f1": 0.013012883315729029,
+      "rank_among_66_ablation_candidates": 1
+    },
+    {
+      "role": "ablation_2",
+      "model_id": "decision_tree",
+      "run_id": "ablation_drop1_chlorides_v1",
+      "model_dir": "outputs/results/decision_tree/ablation_drop1_chlorides_v1",
+      "n_features_used": 10,
+      "kept_features": [
+        "fixed acidity",
+        "volatile acidity",
+        "citric acid",
+        "residual sugar",
+        "free sulfur dioxide",
+        "total sulfur dioxide",
+        "density",
+        "pH",
+        "sulphates",
+        "alcohol"
+      ],
+      "deleted_features": [
+        "chlorides"
+      ],
+      "val_macro_f1": 0.568487861947938,
+      "val_macro_recall": 0.5620929403523466,
+      "val_accuracy": 0.5768261964735516,
+      "delta_val_macro_f1": 0.0032404459303037036,
+      "rank_among_66_ablation_candidates": 2
+    }
+  ],
+  "verification": {
+    "selected_val_best_v1": {
+      "result_contract": "passed",
+      "n_features_in": 11,
+      "features_match": true,
+      "batch_predictions_397_consistent": true,
+      "metrics_recomputed_match": true,
+      "single_and_batch_agree": true,
+      "artifact_sha256": {
+        "metrics.json": "b063b86de20d18d3e96ad7851dd55db4047d659258ebc6211722eee4e5cebef5",
+        "predictions.csv": "6c3b49fafcf045d0966f92f67658b509350e93a49ea7175c67d65b6fc89d1e4a",
+        "model.joblib": "3596d4ab297399c8748273a6bc0524063fe21698c8d9061b01405a9f57a80456"
+      }
+    },
+    "ablation_drop1_citric_acid_v1": {
+      "result_contract": "passed",
+      "n_features_in": 11,
+      "features_match": true,
+      "batch_predictions_397_consistent": true,
+      "metrics_recomputed_match": true,
+      "single_and_batch_agree": true,
+      "artifact_sha256": {
+        "metrics.json": "5050d69e17fdd37aaedfb308de7b75cef8ea8746817e224d23776f786576276c",
+        "predictions.csv": "0455114e6884a24e3c78ccc41ded0adcec9d49feda33cdc7d4c0d08b8c88e7d2",
+        "model.joblib": "6b85618d5bd89367bfb564c3e7dbbc170eb20535856e60322a9c1c517fa4fbb3"
+      }
+    },
+    "ablation_drop1_chlorides_v1": {
+      "result_contract": "passed",
+      "n_features_in": 11,
+      "features_match": true,
+      "batch_predictions_397_consistent": true,
+      "metrics_recomputed_match": true,
+      "single_and_batch_agree": true,
+      "artifact_sha256": {
+        "metrics.json": "1a3f8076ad8e888c6460ff27dc3727a402be51b6e9dec1b7514b28a2f3d00c53",
+        "predictions.csv": "f7b761cd89e8b1ba1bf99581e80e15034606324aa163eac7ade8a8226630cc67",
+        "model.joblib": "9de86186176fa3975d337da6f65f4bd0f8600fae51ac788c688822ebbbe682d5"
+      }
+    }
+  }
+}
